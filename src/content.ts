@@ -120,6 +120,7 @@ export const subjects: Subject[] = [
             ],
             files: [
               { title: "ใบความรู้ การผลิตสินค้าและบริการ", file: "files/m2/u2-reading.pdf", kind: "ใบความรู้" },
+              { title: "ใบงาน ร้านของเราที่ “กาดมั่วคัวฮอม” กับเศรษฐศาสตร์", file: "files/m2/u2-worksheet-kad.pdf", kind: "ใบงาน" },
               { title: "สไลด์ การผลิตสินค้าและบริการ", file: "files/m2/u2-slides.pdf", kind: "สไลด์" },
             ],
             videos: [],
