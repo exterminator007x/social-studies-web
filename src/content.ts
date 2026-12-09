@@ -856,6 +856,7 @@ export const subjects: Subject[] = [
             files: [
               { title: "ใบความรู้ ยุคแห่งการสำรวจและจักรวรรดินิยม", file: "files/m5/u5-reading.pdf", kind: "ใบความรู้" },
               { title: "ใบงาน ยุคแห่งการสำรวจและจักรวรรดินิยม", file: "files/m5/u5-worksheet.pdf", kind: "ใบงาน" },
+              { title: "สไลด์ ยุคแห่งการสำรวจและจักรวรรดินิยม (36 หน้า · 4.5 MB)", file: "files/m5/u5-slides.pdf", kind: "สไลด์" },
             ],
             videos: [
               { title: "ลัทธิจักรวรรดินิยม (SOC EDUCATE โซครูวุฒิ)", youtubeId: "bpELyjoi1kQ" },
