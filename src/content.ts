@@ -2,7 +2,7 @@
 // ไฟล์ PDF วางไว้ที่ public/files/<subject id>/ แล้วอ้างชื่อไฟล์ใน files
 
 export type Doc = { title: string; file: string; kind: "ใบความรู้" | "ใบงาน" | "สไลด์" };
-export type Video = { title: string; youtubeId: string };
+export type Video = { title: string; youtubeId?: string; file?: string }; // file = คลิปของครูใน public/videos/ (แนวตั้ง 9:16 มีภาพปก .jpg ชื่อเดียวกัน)
 export type Unit = {
   id: string;
   no: number;
@@ -123,7 +123,9 @@ export const subjects: Subject[] = [
               { title: "ใบงาน ร้านของเราที่ “กาดมั่วคัวฮอม” กับเศรษฐศาสตร์", file: "files/m2/u2-worksheet-kad.pdf", kind: "ใบงาน" },
               { title: "สไลด์ การผลิตสินค้าและบริการ", file: "files/m2/u2-slides.pdf", kind: "สไลด์" },
             ],
-            videos: [],
+            videos: [
+              { title: "คลิปครู: “ทุน” ไม่ใช่ “เงิน” ในทางเศรษฐศาสตร์", file: "videos/m2/u2-capital-vs-money.mp4" },
+            ],
           },
           {
             id: "u3",
@@ -208,7 +210,9 @@ export const subjects: Subject[] = [
               { title: "ใบความรู้ ระบบเศรษฐกิจ", file: "files/m2/u4-reading.pdf", kind: "ใบความรู้" },
               { title: "สไลด์ ระบบเศรษฐกิจ", file: "files/m2/u4-slides.pdf", kind: "สไลด์" },
             ],
-            videos: [],
+            videos: [
+              { title: "คลิปครู: ศึก 3 อุดมการณ์เศรษฐกิจโลก", file: "videos/m2/u4-three-economic-systems.mp4" },
+            ],
           },
           {
             id: "u5",
@@ -740,6 +744,7 @@ export const subjects: Subject[] = [
               { title: "อารยธรรมกรีกโบราณ (สไลด์ 101 หน้า · 8.7 MB)", file: "files/m5/u3-greek-slides.pdf", kind: "สไลด์" },
             ],
             videos: [
+              { title: "คลิปครู: การล่มสลายของจักรวรรดิโรมันตะวันตก", file: "videos/m5/u3-fall-of-western-rome.mp4" },
               { title: "สรุปอารยธรรมกรีก คลิปเดียวจบ (Point of View)", youtubeId: "ppl0ymHXUkg" },
               { title: "สรุปอารยธรรมโรมัน คลิปเดียวจบ (Point of View)", youtubeId: "HqTEOd9kPdk" },
             ],
@@ -801,6 +806,10 @@ export const subjects: Subject[] = [
               { title: "สไลด์ สงครามครูเสด", file: "files/m5/u4-crusades-slides.pdf", kind: "สไลด์" },
             ],
             videos: [
+              { title: "คลิปครู: คริสต์ศาสนาในยุคกลาง", file: "videos/m5/u4-christianity-middle-ages.mp4" },
+              { title: "คลิปครู: สงครามครูเสด (แอนิเมชันแผนที่)", file: "videos/m5/u4-crusades-map.mp4" },
+              { title: "คลิปครู: ครูเสด ริชาร์ดกับซาลาดิน", file: "videos/m5/u4-richard-saladin.mp4" },
+              { title: "คลิปครู: กาฬโรคระบาด (Black Death)", file: "videos/m5/u4-black-death.mp4" },
               { title: "ยุคฟื้นฟูศิลปวิทยาการ สรุปใน 4 นาที (Lekker History)", youtubeId: "UzBC8sh82rY" },
               { title: "สรุปยุคเรเนซองส์ คลิปเดียวจบ (Point of View)", youtubeId: "z8YZhtNyrPQ" },
             ],
@@ -859,6 +868,8 @@ export const subjects: Subject[] = [
               { title: "สไลด์ ยุคแห่งการสำรวจและจักรวรรดินิยม (36 หน้า · 4.5 MB)", file: "files/m5/u5-slides.pdf", kind: "สไลด์" },
             ],
             videos: [
+              { title: "คลิปครู: ยุคแห่งการสำรวจและจักรวรรดินิยม", file: "videos/m5/u5-age-of-exploration.mp4" },
+              { title: "คลิปครู: โคลัมบัสเดินทางถึงอเมริกา", file: "videos/m5/u5-columbus.mp4" },
               { title: "ลัทธิจักรวรรดินิยม (SOC EDUCATE โซครูวุฒิ)", youtubeId: "bpELyjoi1kQ" },
               { title: "โปรตุเกส จุดเริ่มต้นการล่าอาณานิคมโลก (Point of View)", youtubeId: "JH27T7JHR4E" },
             ],

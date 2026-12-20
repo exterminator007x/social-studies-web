@@ -312,15 +312,26 @@ function UnitPage({ subject, unit, units }: { subject: Subject; unit: Unit; unit
             <SectionTitle>คลิปแนะนำ</SectionTitle>
             <div className="grid gap-5">
               {unit.videos.map((v) => (
-                <figure key={v.youtubeId}>
-                  <iframe
-                    src={`https://www.youtube-nocookie.com/embed/${v.youtubeId}`}
-                    title={v.title}
-                    loading="lazy"
-                    allowFullScreen
-                    className="aspect-video w-full rounded-xl border"
-                  />
-                  <figcaption className="mt-2 text-sm text-muted-foreground">{v.title}</figcaption>
+                <figure key={v.youtubeId ?? v.file}>
+                  {v.file ? (
+                    <video
+                      src={v.file}
+                      poster={v.file.replace(/\.mp4$/, ".jpg")}
+                      controls
+                      playsInline
+                      preload="none"
+                      className="mx-auto aspect-[9/16] w-full max-w-xs rounded-xl border bg-black"
+                    />
+                  ) : (
+                    <iframe
+                      src={`https://www.youtube-nocookie.com/embed/${v.youtubeId}`}
+                      title={v.title}
+                      loading="lazy"
+                      allowFullScreen
+                      className="aspect-video w-full rounded-xl border"
+                    />
+                  )}
+                  <figcaption className={`mt-2 text-sm text-muted-foreground ${v.file ? "text-center" : ""}`}>{v.title}</figcaption>
                 </figure>
               ))}
             </div>
