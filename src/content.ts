@@ -805,6 +805,7 @@ export const subjects: Subject[] = [
               { title: "ใบงาน จุดเริ่มต้นสู่โลกสมัยใหม่", file: "files/m5/u4-worksheet.pdf", kind: "ใบงาน" },
               { title: "สไลด์ สงครามครูเสด", file: "files/m5/u4-crusades-slides.pdf", kind: "สไลด์" },
               { title: "สไลด์ ทบทวนก่อนสอบกลางภาค หน่วย 4–5 (19 หน้า)", file: "files/m5/review-midterm-u4-u5-slides.pdf", kind: "สไลด์" },
+              { title: "ใบความรู้จดตาม ทบทวนก่อนสอบกลางภาค หน่วย 4–5 (2 หน้า)", file: "files/m5/review-midterm-u4-u5-notes.pdf", kind: "ใบความรู้" },
             ],
             videos: [
               { title: "คลิปครู: คริสต์ศาสนาในยุคกลาง", file: "videos/m5/u4-christianity-middle-ages.mp4" },
@@ -868,6 +869,7 @@ export const subjects: Subject[] = [
               { title: "ใบงาน ยุคแห่งการสำรวจและจักรวรรดินิยม", file: "files/m5/u5-worksheet.pdf", kind: "ใบงาน" },
               { title: "สไลด์ ยุคแห่งการสำรวจและจักรวรรดินิยม (36 หน้า · 4.5 MB)", file: "files/m5/u5-slides.pdf", kind: "สไลด์" },
               { title: "สไลด์ ทบทวนก่อนสอบกลางภาค หน่วย 4–5 (19 หน้า)", file: "files/m5/review-midterm-u4-u5-slides.pdf", kind: "สไลด์" },
+              { title: "ใบความรู้จดตาม ทบทวนก่อนสอบกลางภาค หน่วย 4–5 (2 หน้า)", file: "files/m5/review-midterm-u4-u5-notes.pdf", kind: "ใบความรู้" },
             ],
             videos: [
               { title: "คลิปครู: ยุคแห่งการสำรวจและจักรวรรดินิยม", file: "videos/m5/u5-age-of-exploration.mp4" },
